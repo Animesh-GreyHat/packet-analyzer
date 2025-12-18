@@ -1,0 +1,8 @@
+This Packet Analyzer tool is developed strictly for educational purposes.
+
+Ethical Guidelines:
+- Do not use on public or private networks without permission.
+- Only analyze traffic on networks you own or have authorization for.
+- Unauthorized packet sniffing is illegal and unethical.
+
+The developer is not responsible for misuse of this tool.
